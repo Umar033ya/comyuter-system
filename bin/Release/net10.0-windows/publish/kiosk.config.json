@@ -1,0 +1,27 @@
+{
+  // O'yin ichida Win / Alt+Tab / Alt+Esc / Ctrl+Esc bloklanishi kerak bo'lsa true qiling.
+  // false (standart) bo'lsa o'yin ochilganda bu tugmalar o'yinning o'ziga o'tadi,
+  // lekin admin chiqish (Ctrl+Shift+Q, Ctrl+Alt+F12) baribir ishlaydi.
+  "blockAltTabDuringGame": false,
+
+  // O'yin ichida Alt+F4 ham bloklanishi kerak bo'lsa true qiling.
+  "blockAltF4DuringGame": false,
+
+  // O'yin ishlayotganda ekranning yuqori o'ng burchagida "KIOSKGA QAYTISH" tugmasi ko'rinsinmi.
+  "showReturnBarDuringGame": true,
+
+  // O'yin ishga tushgandan keyingi "startup grace" (soniya). Bu vaqt ichida kiosk hech qachon
+  // avtomatik qaytmaydi: Steam / TLauncher / splash launcher avval oyna ochib, keyin yopilib,
+  // asosiy o'yin jarayoni kechroq ishga tushishi mumkin. 5..180 oralig'ida.
+  "gameStartupGraceSeconds": 30,
+
+  // Jarayon haqiqiy o'yin deb hisoblanishi uchun kamida shuncha soniya yashashi kerak (2..60).
+  // Qisqa umr ko'radigan launcher/helper jarayonlar "o'yin tugadi" deb hisoblanmaydi.
+  "minGameRunSeconds": 5,
+
+  // Asosiy o'yin jarayoni yopilgandan keyin kioskga qaytishdan oldingi kichik kutish (soniya).
+  "gameExitGraceSeconds": 4,
+
+  // Windows hookni kutilmaganda tashlab yuborsa, avtomatik qayta o'rnatish.
+  "autoReinstallHook": true
+}
